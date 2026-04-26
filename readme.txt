@@ -44,4 +44,3 @@ Installation
 
 Extract the build folder into your compatibilitytools.d directory and restart Steam. You can then select "Proton-Edge" from the game's compatibility properties.
 
-This version looks like a proper technical readme. Everything is clear, the commands are distinct, and the tone is professional. You're ready to ship it!
